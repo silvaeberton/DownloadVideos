@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+config.json
+yt-dlp/
+youtube-dl/
+*.mp4
+*.mkv
+*.webm
+*.part
